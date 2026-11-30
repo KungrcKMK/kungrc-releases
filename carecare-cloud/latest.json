@@ -1,8 +1,8 @@
 {
-  "version": "2.1.8",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.8/CarCareAIManager-Setup-2.1.8.exe",
-  "notes": "CarCare AI Manager 2.1.8\n\n- บันทึกการใช้หน่วยความจำของโปรแกรมทุก 5 นาที ช่วยหาสาเหตุเมื่อโปรแกรมปิดตัวเอง",
-  "sha256": "f13a41549cb72af058a25ec3f84c16b34438b488a2860d86d3e8ddb8c406a675",
-  "size": 340825281,
+  "version": "2.1.9",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.9/CarCareAIManager-Setup-2.1.9.exe",
+  "notes": "CarCare AI Manager 2.1.9\n\n- ตั้งจุดจอดไม่ค้างแล้ว (กดปุ่มแล้วคลิกบนภาพได้เลย · Delete = ลบจุด · Esc = ยกเลิก)\n- รถที่เซนเซอร์มองไม่เห็น: กล้องนับแทนจากจุดจอดหรือป้ายทะเบียน\n- ตรวจป้ายระหว่างงาน แยกรถ 2 คันที่ถูกรวมเป็นงานเดียว\n- ป้ายแดง: นับเป็นงาน ใช้แยกคัน ไม่ส่งไปอ่านด้วย AI · แก้รถสีแดงถูกจับเป็นป้ายแดง",
+  "sha256": "02f6dc9dd4df68aab6c7cc4c3542e14a79cba1eaef831310255a927194a45520",
+  "size": 340826797,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
