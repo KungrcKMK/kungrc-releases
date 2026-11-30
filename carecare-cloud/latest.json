@@ -1,8 +1,8 @@
 {
-  "version": "2.1.6",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.6/CarCareAIManager-Setup-2.1.6.exe",
-  "notes": "CarCare AI Manager 2.1.6\n\n- เก็บข้อมูลเทียบเซนเซอร์กับกล้อง เพื่อปรับค่าเซนเซอร์ของแต่ละช่องให้แม่นขึ้น",
-  "sha256": "b2f873757096a51a67878f44cc59afffa6c3e6970bf6e4ea0ed901acef614c9f",
-  "size": 340270902,
+  "version": "2.1.7",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.7/CarCareAIManager-Setup-2.1.7.exe",
+  "notes": "CarCare AI Manager 2.1.7\n\n- ช่องที่เซนเซอร์นับ: รอรถจอดก่อนถ่ายรูปอ่านป้าย (ป้ายใหญ่ คม อ่านแม่นขึ้น)\n- หน้ายืนยันป้าย: ขยายรูปป้ายที่เล็กให้ดูง่ายขึ้น",
+  "sha256": "4a2237855eb149f4193305e308d1f4a1004122213c1498b6aa2e696c8de69953",
+  "size": 340796159,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
