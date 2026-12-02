@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "notes": "เพิ่ม /start /status ปุ่มจำนวนชุดและยกเลิก คิวงานเมื่อเครื่องพิมพ์ปิด (พิมพ์ให้เองเมื่อเครื่องกลับมา และแจ้งผู้ดูแล) และรวมหลายไฟล์ที่ส่งพร้อมกันเป็นงานเดียว",
-  "sha256": "f6ca6bb2c611feee06097c40707a25cdf68f6b5bf6aac4141dd01f36787d7409",
-  "size": 27398158,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/telegramprint-v1.0.1/TelegramPrint-Setup-1.0.1.exe"
+  "version": "1.0.2",
+  "notes": "เพิ่มกล่องงานค้างในแท็บงาน (ดูคิว ลำดับ เวลาที่เหลือ และกดยกเลิกจากคอมได้) จุดบอกเครื่องพิมพ์เปิด/ปิด และเปิดโปรแกรมแล้วเริ่มรับงานเองทันที",
+  "sha256": "2a4813e4a7e6e9dfa92f88b325f834d8038dadd8b6946a06e7b07bcadef76cba",
+  "size": 27404390,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/telegramprint-v1.0.2/TelegramPrint-Setup-1.0.2.exe"
 }
