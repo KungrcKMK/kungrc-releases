@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "notes": "เวอร์ชันแรก: รับไฟล์จาก Telegram ถามสีหรือขาวดำ ถามรหัส PDF ย่อลงถาด และอัปเดตตัวเอง",
+  "sha256": "f0b4a7bd5d8293b766525e22e73611fca0eb865bbab371e4fe508e945a29b741",
+  "size": 27383639,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/telegramprint-v1.0.0/TelegramPrint-Setup-1.0.0.exe"
+}
