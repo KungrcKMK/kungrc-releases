@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "notes": "กด 🔄 เช็คอัปเดตตอนนี้ แล้วถาม ",
-  "sha256": "eb98573a8bae5e8fac09afc7dfe8ab50567767b60b5d5ad7bd3c36553e07a851",
-  "size": 62265572,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/tachang-v1.0.4/TaChangPakJaew-Setup-1.0.4.exe"
+  "version": "1.0.5",
+  "notes": "แก้การลบผลชั่งเมื่อบันทึกประวัติไม่ได้ และให้แอปเปิดได้เมื่อไฟล์รายชื่อผู้ใช้เสีย",
+  "sha256": "2fb03da36d578153ac618e1fefc5ca7566f1d7b2a7225d029f214bd40886e5d3",
+  "size": 61501419,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/tachang-v1.0.5/TaChangPakJaew-Setup-1.0.5.exe"
 }
