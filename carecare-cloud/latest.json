@@ -1,8 +1,8 @@
 {
-  "version": "2.1.9",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.9/CarCareAIManager-Setup-2.1.9.exe",
-  "notes": "CarCare AI Manager 2.1.9\n\n- ตั้งจุดจอดไม่ค้างแล้ว (กดปุ่มแล้วคลิกบนภาพได้เลย · Delete = ลบจุด · Esc = ยกเลิก)\n- รถที่เซนเซอร์มองไม่เห็น: กล้องนับแทนจากจุดจอดหรือป้ายทะเบียน\n- ตรวจป้ายระหว่างงาน แยกรถ 2 คันที่ถูกรวมเป็นงานเดียว\n- ป้ายแดง: นับเป็นงาน ใช้แยกคัน ไม่ส่งไปอ่านด้วย AI · แก้รถสีแดงถูกจับเป็นป้ายแดง",
-  "sha256": "02f6dc9dd4df68aab6c7cc4c3542e14a79cba1eaef831310255a927194a45520",
-  "size": 340826797,
+  "version": "2.1.10",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.10/CarCareAIManager-Setup-2.1.10.exe",
+  "notes": "CarCare AI Manager 2.1.10\n\n- รูปรถออกใน Telegram: ลายน้ำแดงเตือนเมื่อไม่พบป้าย อ่านป้ายไม่ได้ หรือทะเบียนอาจไม่ถูก",
+  "sha256": "34cb11a32e4206037d5ba1f14553272f0141610cca988cf4d5f941ebc9e495fb",
+  "size": 340827904,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
