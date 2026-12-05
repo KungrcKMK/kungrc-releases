@@ -1,8 +1,8 @@
 {
-  "version": "2.1.11",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.11/CarCareAIManager-Setup-2.1.11.exe",
-  "notes": "CarCare AI Manager 2.1.11\n\n- ลายน้ำเตือนบอกสาเหตุให้หน้างาน: ทะเบียนโดนบัง / เห็นป้ายไม่ครบ / ไม่มีมุมอ่าน / ป้ายไม่สมบูรณ์\n- แก้ป้ายชัดแต่ขึ้นว่าไม่พบป้าย และอ่านตัวอักษรไทยคล้ายกันแล้วขึ้นว่าอาจไม่ถูก",
-  "sha256": "07a7949221e7e7c7e0a1f419cd96fdd6c42b2bc82b5b2038ec38554d3deae5e4",
-  "size": 340837266,
+  "version": "2.1.12",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.12/CarCareAIManager-Setup-2.1.12.exe",
+  "notes": "CarCare AI Manager 2.1.12\n\n- แก้กล้องไม่มีภาพหลังลงอัปเดต (เดิมต้องรีสตาร์ตคอมถึงจะกลับมา)",
+  "sha256": "da4ea8a83657c3747fe6df81b81cd70c8ef2d7f7d98adffa467a1d30ded43ac2",
+  "size": 340853423,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
