@@ -1,8 +1,8 @@
 {
-  "version": "2.1.12",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.12/CarCareAIManager-Setup-2.1.12.exe",
-  "notes": "CarCare AI Manager 2.1.12\n\n- แก้กล้องไม่มีภาพหลังลงอัปเดต (เดิมต้องรีสตาร์ตคอมถึงจะกลับมา)",
-  "sha256": "da4ea8a83657c3747fe6df81b81cd70c8ef2d7f7d98adffa467a1d30ded43ac2",
-  "size": 340853423,
+  "version": "2.1.13",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.13/CarCareAIManager-Setup-2.1.13.exe",
+  "notes": "CarCare AI Manager 2.1.13\n\n- รูปรถออกใน Telegram บอกเวลาเข้า เวลาออก และเวลาที่อยู่ในช่องบนรูป",
+  "sha256": "51376ff5a6fdf7a6d2e9c8fa231573a65fb807e1daf16354a03dc711831541eb",
+  "size": 340850059,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
