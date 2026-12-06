@@ -1,7 +1,7 @@
 {
-  "version": "2.1.12",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.12/CarCareAIManager-FromCount-Setup-2.1.12.exe",
+  "version": "2.1.13",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.13/CarCareAIManager-FromCount-Setup-2.1.13.exe",
   "notes": "เปลี่ยนเป็น CarCare AI Manager (QUICKY) — ใช้ชื่อสาขาและกล้องเดิม แล้วถอนโปรแกรมเดิมออกให้อัตโนมัติ",
-  "sha256": "d672189d23751e82035bb94c4720ce60eba3c2ba1b1b2f8fcdb32fce7c1f4ae3",
-  "size": 340853504
+  "sha256": "a7267cd134f258d8487c70e118e24c45a1deab5d221ce060bb28ef1ab7598f82",
+  "size": 340850157
 }
