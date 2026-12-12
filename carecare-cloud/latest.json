@@ -1,8 +1,8 @@
 {
-  "version": "2.1.13",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.13/CarCareAIManager-Setup-2.1.13.exe",
-  "notes": "CarCare AI Manager 2.1.13\n\n- รูปรถออกใน Telegram บอกเวลาเข้า เวลาออก และเวลาที่อยู่ในช่องบนรูป",
-  "sha256": "51376ff5a6fdf7a6d2e9c8fa231573a65fb807e1daf16354a03dc711831541eb",
-  "size": 340850059,
+  "version": "2.1.14",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.14/CarCareAIManager-Setup-2.1.14.exe",
+  "notes": "CarCare AI Manager 2.1.14\n\n- แก้การนับรถคันเดิมซ้ำ เมื่อรถขยับระหว่างล้างในช่องที่กล้องช่วยนับ",
+  "sha256": "9cd6e004b1971842b3229c70a6076314eb265c0f4485134f57d781367ec3902c",
+  "size": 340838759,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
