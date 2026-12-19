@@ -1,8 +1,8 @@
 {
-  "version": "2.1.14",
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.14/CarCareAIManager-Setup-2.1.14.exe",
-  "notes": "CarCare AI Manager 2.1.14\n\n- แก้การนับรถคันเดิมซ้ำ เมื่อรถขยับระหว่างล้างในช่องที่กล้องช่วยนับ",
-  "sha256": "9cd6e004b1971842b3229c70a6076314eb265c0f4485134f57d781367ec3902c",
-  "size": 340838759,
+  "version": "2.1.15",
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/carecare-cloud-v2.1.15/CarCareAIManager-Setup-2.1.15.exe",
+  "notes": "CarCare AI Manager 2.1.15\n\n- แยกรถที่จอดต่อกันเป็นคันละแถว เมื่อภาพตัวรถเปลี่ยนเป็นคันอื่น\n- อัปเดตโปรแกรมเองทันทีเมื่อมีรุ่นใหม่",
+  "sha256": "30a2b5c95d0f9df523914078ee442f440ed2912d67fdacce5dfd443be618db65",
+  "size": 340829462,
   "webapp_url": "https://carcare-api.quicky-carcare.workers.dev"
 }
