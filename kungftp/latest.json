@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "notes": "เพิ่มปุ่มลบกล้องในหน้ากล้อง",
-  "sha256": "b76e7c6c2aadeca220e9d2f66c380855939c7931301de8099ac05ca6fb2f6e60",
-  "size": 103392277,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungftp-v1.0.2/SnapFlow-Setup-1.0.2.exe"
+  "version": "1.0.3",
+  "notes": "ไอคอนใหม่ · ค่าตั้งบันทึกเองเมื่อออกจากหน้า · แถบด้านซ้ายแสดงชื่อหน้าและจำนวนรูปรอตรวจ · ข้อความบนจอใช้คำว่าผู้ร่วมงาน · ตัวอักษรไทยในบันทึกการทำงานอ่านง่ายขึ้น",
+  "sha256": "eefd3fd90376021990413a2906ee4ef75c2160c5891201b4f35121be9cb4963e",
+  "size": 103486622,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungftp-v1.0.3/SnapFlow-Setup-1.0.3.exe"
 }
