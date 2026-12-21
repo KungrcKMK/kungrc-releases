@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "notes": "ซ่อนหน้าต่าง mpv ทั้งสองตัวจากแถบงาน เหลือไอคอน KungRC Switcher อันเดียว",
-  "sha256": "84a1222e3b5e31c0e1a6310bbd56301f306c187cb5d6d5f4a99aaf3ce69032d6",
-  "size": 65506167,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.4/KungRC-Switcher-Setup-1.0.4.exe"
+  "version": "1.0.5",
+  "notes": "แก้จอนอกดำทั้งที่กำลังเล่น (ชั้นภาพที่ว่างค้างทึบบังภาพ)",
+  "sha256": "1575378d5a74536c0f6b1498d9598665830300bdb69dc7484167ec0475c58b4c",
+  "size": 65499912,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.5/KungRC-Switcher-Setup-1.0.5.exe"
 }
