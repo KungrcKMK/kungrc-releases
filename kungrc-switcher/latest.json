@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "notes": "แก้เครื่องที่เพิ่งติดตั้ง: เพิ่มปุ่มแล้วปุ่มไม่ขึ้น (โปรแกรมสร้างโฟลเดอร์เก็บปุ่มให้เอง)",
-  "sha256": "750264bd249e2d513f708a0604cb9e8c657cb8770a5406167cff50529e8fdbdc",
-  "size": 65502227,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.3/KungRC-Switcher-Setup-1.0.3.exe"
+  "version": "1.0.4",
+  "notes": "ซ่อนหน้าต่าง mpv ทั้งสองตัวจากแถบงาน เหลือไอคอน KungRC Switcher อันเดียว",
+  "sha256": "84a1222e3b5e31c0e1a6310bbd56301f306c187cb5d6d5f4a99aaf3ce69032d6",
+  "size": 65506167,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.4/KungRC-Switcher-Setup-1.0.4.exe"
 }
