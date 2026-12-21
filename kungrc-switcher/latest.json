@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "notes": "รายการจอเรียงตามลำดับเดียวกับที่ mpv เล่นจริง (เดิมชื่อจอในรายการไม่ตรงกับจอที่ภาพขึ้น)",
-  "sha256": "89af6af04c93511fda1faf4a76a32e98ac98b40633c1864813a20221861b745b",
-  "size": 65496982,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.6/KungRC-Switcher-Setup-1.0.6.exe"
+  "version": "1.0.7",
+  "notes": "ปิดโปรแกรมแล้วตัวเล่นวิดีโอบนจอนอกปิดตามด้วย",
+  "sha256": "345087ebc6b457cfab58b6cf8cdfea591d09ffe7789c2b70092ef9bd4958f024",
+  "size": 65499033,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.7/KungRC-Switcher-Setup-1.0.7.exe"
 }
