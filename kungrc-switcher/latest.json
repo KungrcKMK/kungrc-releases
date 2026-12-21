@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "notes": "แก้จอนอกดำทั้งที่กำลังเล่น (ชั้นภาพที่ว่างค้างทึบบังภาพ)",
-  "sha256": "1575378d5a74536c0f6b1498d9598665830300bdb69dc7484167ec0475c58b4c",
-  "size": 65499912,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.5/KungRC-Switcher-Setup-1.0.5.exe"
+  "version": "1.0.6",
+  "notes": "รายการจอเรียงตามลำดับเดียวกับที่ mpv เล่นจริง (เดิมชื่อจอในรายการไม่ตรงกับจอที่ภาพขึ้น)",
+  "sha256": "89af6af04c93511fda1faf4a76a32e98ac98b40633c1864813a20221861b745b",
+  "size": 65496982,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.6/KungRC-Switcher-Setup-1.0.6.exe"
 }
