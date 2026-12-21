@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "notes": "เอาการเฟดออก: เปลี่ยนภาพแบบตัดทันที ภาพเดิมค้างจนภาพใหม่พร้อม ไม่มีจอดำ · ปุ่ม + เพิ่มปุ่ม เลือกไฟล์ได้แล้ว",
-  "sha256": "bae8a1daf7dd26fb5b5055b41babc54088ee91255035b6072cf13489bbb18a8f",
-  "size": 65498901,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.2/KungRC-Switcher-Setup-1.0.2.exe"
+  "version": "1.0.3",
+  "notes": "แก้เครื่องที่เพิ่งติดตั้ง: เพิ่มปุ่มแล้วปุ่มไม่ขึ้น (โปรแกรมสร้างโฟลเดอร์เก็บปุ่มให้เอง)",
+  "sha256": "750264bd249e2d513f708a0604cb9e8c657cb8770a5406167cff50529e8fdbdc",
+  "size": 65502227,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.3/KungRC-Switcher-Setup-1.0.3.exe"
 }
