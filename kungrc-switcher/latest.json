@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "notes": "เวอร์ชันแรก: สวิชเชอร์วิดีโอขึ้นจอนอก เปลี่ยนภาพแบบซ้อน (ไม่มีจอดำ) ทั้งระหว่างปุ่มและไฟล์ในโฟลเดอร์ อัปเดตออนไลน์",
-  "sha256": "b3c804c08c69f45c364e56a612691f1059ef635d8548f548fd0cf106c51ffa71",
-  "size": 65504720,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.0/KungRC-Switcher-Setup-1.0.0.exe"
+  "version": "1.0.1",
+  "notes": "รวมแถวปุ่มควบคุม (จอดำ พักจอ เสียง เวลาเฟด) กับแถวชุดแหล่งภาพเป็นแถวเดียว",
+  "sha256": "bf88dd9eeba30e2f908c1c74cd797d829e3146ac0c28471e4d6d474e9b6fe3ce",
+  "size": 65493390,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.1/KungRC-Switcher-Setup-1.0.1.exe"
 }
