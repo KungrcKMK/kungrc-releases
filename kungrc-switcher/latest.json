@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "notes": "ปิดโปรแกรมแล้วตัวเล่นวิดีโอบนจอนอกปิดตามด้วย",
-  "sha256": "345087ebc6b457cfab58b6cf8cdfea591d09ffe7789c2b70092ef9bd4958f024",
-  "size": 65499033,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.7/KungRC-Switcher-Setup-1.0.7.exe"
+  "version": "1.0.8",
+  "notes": "เพิ่มปุ่ม + เฉพาะไฟล์ (ไฟล์ละปุ่ม) และตัวเลือกภาพนิ่งขยายเต็มจอในตั้งค่าปุ่ม",
+  "sha256": "f4d7ebcbe07fbd5b629227eb44d020dcbd7818fb88cea7ee09d048365aea44aa",
+  "size": 65493891,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.8/KungRC-Switcher-Setup-1.0.8.exe"
 }
