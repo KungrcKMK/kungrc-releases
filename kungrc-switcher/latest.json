@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "notes": "อัปเดตมีทางสำรองเมื่อเครื่องตรวจใบรับรองไม่ผ่าน (และเปิดในเบราว์เซอร์ได้), จอเตรียมแสดงภาพนิ่งขนาดใหญ่ได้, จอเวทีอยู่เหนือแถบงาน Windows",
-  "sha256": "271a3dca8780a983bdd479de13fc904fe6edf61a3429e84d6500bae13105a7ac",
-  "size": 65702013,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.10/KungRC-Switcher-Setup-1.0.10.exe"
+  "version": "1.0.11",
+  "notes": "เพิ่มปุ่มคิว: เลือกไฟล์จากหลายโฟลเดอร์ เรียงลำดับเอง ตั้งค่าทีละไฟล์ (เวลาภาพนิ่ง เต็มจอ ปิดเสียง ไปต่อ/ค้างรอกด/วนไฟล์นี้) · ปุ่มถัดไปและคีย์ N · ปุ่มโฟลเดอร์ตั้งภาพนิ่งค้างจนกดถัดไปได้ · ล่างจอบอกไฟล์ถัดไป",
+  "sha256": "97e2adf295f2ac004f55981c5ec60acb3f71ad471b41860d5020fc753dab822d",
+  "size": 65693018,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.11/KungRC-Switcher-Setup-1.0.11.exe"
 }
