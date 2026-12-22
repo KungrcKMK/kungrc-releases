@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "notes": "แก้เครื่องที่อัปเดตไม่ได้ (CERTIFICATE_VERIFY_FAILED): ตรวจใบรับรองผ่าน Windows",
-  "sha256": "651b76bb0735607ba3f0d6fb2dee2f94a6f2293a1f4232e4afee7abade81a828",
-  "size": 65576308,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.9/KungRC-Switcher-Setup-1.0.9.exe"
+  "version": "1.0.10",
+  "notes": "อัปเดตมีทางสำรองเมื่อเครื่องตรวจใบรับรองไม่ผ่าน (และเปิดในเบราว์เซอร์ได้), จอเตรียมแสดงภาพนิ่งขนาดใหญ่ได้, จอเวทีอยู่เหนือแถบงาน Windows",
+  "sha256": "271a3dca8780a983bdd479de13fc904fe6edf61a3429e84d6500bae13105a7ac",
+  "size": 65702013,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.10/KungRC-Switcher-Setup-1.0.10.exe"
 }
