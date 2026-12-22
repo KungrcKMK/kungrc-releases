@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "notes": "เพิ่มปุ่ม + เฉพาะไฟล์ (ไฟล์ละปุ่ม) และตัวเลือกภาพนิ่งขยายเต็มจอในตั้งค่าปุ่ม",
-  "sha256": "f4d7ebcbe07fbd5b629227eb44d020dcbd7818fb88cea7ee09d048365aea44aa",
-  "size": 65493891,
-  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.8/KungRC-Switcher-Setup-1.0.8.exe"
+  "version": "1.0.9",
+  "notes": "แก้เครื่องที่อัปเดตไม่ได้ (CERTIFICATE_VERIFY_FAILED): ตรวจใบรับรองผ่าน Windows",
+  "sha256": "651b76bb0735607ba3f0d6fb2dee2f94a6f2293a1f4232e4afee7abade81a828",
+  "size": 65576308,
+  "url": "https://github.com/KungrcKMK/kungrc-releases/releases/download/kungrc-switcher-v1.0.9/KungRC-Switcher-Setup-1.0.9.exe"
 }
